@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 #### Added
 - include `java.time.YearMonth` in `SimpleTypeModule.forPrimitiveAndAdditionalTypes()` (mapped to `string`)
 
+#### Changed
+- update the Jackson BOM from `3.0.3` to `3.1.10`
 
 ## [5.0.0] - 2026-02-07
 ### `jsonschema-generator`

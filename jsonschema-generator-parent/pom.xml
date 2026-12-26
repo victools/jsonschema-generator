@@ -179,7 +179,7 @@
 
         <!-- included dependencies -->
         <version.classmate>1.7.2</version.classmate>
-        <version.jackson>3.0.3</version.jackson>
+        <version.jackson>3.1.10</version.jackson>
         <version.slf4j>2.0.17</version.slf4j>
         <!-- test dependencies -->
         <version.jsonassert>1.5.3</version.jsonassert>
