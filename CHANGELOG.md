@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 #### Added
 - include `java.time.YearMonth` in `SimpleTypeModule.forPrimitiveAndAdditionalTypes()` (mapped to `string`)
 
+#### Fixed
+- remove invalid `format` for standard `LocalTime`, `Duration` and `Period` string definitions
+- use `format` `"uri-reference"` instead of `"uri"` for standard `URI` string definition, as a `URI` may be relative
+
 
 ## [5.0.0] - 2026-02-07
 ### `jsonschema-generator`

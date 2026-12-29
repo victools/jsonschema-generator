@@ -95,12 +95,25 @@ public class SimpleTypeModule implements Module {
         Stream.of(java.time.ZonedDateTime.class, java.time.OffsetDateTime.class, java.time.Instant.class,
                 java.util.Date.class, java.util.Calendar.class)
                 .forEach(javaType -> module.withStandardStringType(javaType, "date-time"));
-        Stream.of(java.time.LocalTime.class, java.time.OffsetTime.class)
-                .forEach(javaType -> module.withStandardStringType(javaType, "time"));
-        Stream.of(java.time.Duration.class, java.time.Period.class)
-                .forEach(javaType -> module.withStandardStringType(javaType, "duration"));
+        /*
+         * LocalTime does not fit the definition of "time" (a time with time zone offset) as per RFC3339:
+         * https://datatracker.ietf.org/doc/html/rfc3339#section-5.6
+         */
+        module.withStringType(java.time.LocalTime.class);
+        module.withStandardStringType(java.time.OffsetTime.class, "time");
+        /*
+         * Duration and Period values may be negative ("PT-1M", "P-1D", "P1Y-2M") and a Duration may have fractional
+         * seconds ("PT0.5S"), neither of which fits the definition of "duration" as per RFC3339 Appendix A:
+         * https://datatracker.ietf.org/doc/html/rfc3339#appendix-A
+         */
+        module.withStringType(java.time.Duration.class);
+        module.withStringType(java.time.Period.class);
         module.withStandardStringType(java.util.UUID.class, "uuid");
-        module.withStandardStringType(java.net.URI.class, "uri");
+        /*
+         * A URI may be a relative reference ("a/b", "#fragment"), which fits "uri-reference" but not "uri" as per RFC3986:
+         * https://datatracker.ietf.org/doc/html/rfc3986#section-4.1
+         */
+        module.withStandardStringType(java.net.URI.class, "uri-reference");
         module.withStringType(java.time.ZoneId.class);
         module.withStringType(java.time.YearMonth.class);
         module.withIntegerType(java.math.BigInteger.class);
