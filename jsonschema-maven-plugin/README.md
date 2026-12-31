@@ -1,5 +1,5 @@
 # Java JSON Schema Generator – Maven Plugin
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-maven-plugin/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-maven-plugin)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.victools/jsonschema-maven-plugin)](https://central.sonatype.com/artifact/com.github.victools/jsonschema-maven-plugin)
 
 Maven plugin for the [jsonschema-generator](../jsonschema-generator) – Integrating JSON Schema generation in your builds
 
