@@ -1,5 +1,5 @@
 # Java JSON Schema Generator
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-generator/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-generator)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.victools/jsonschema-generator)](https://central.sonatype.com/artifact/com.github.victools/jsonschema-generator)
 
 Creating JSON Schema (Draft 6, Draft 7, Draft 2019-09 or Draft 2020-12) from your Java classes utilising Jackson (inspired by JJSchema).
 
