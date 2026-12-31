@@ -1,5 +1,5 @@
 # Java JSON Schema Generation – Module jackson
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-module-jackson/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-module-jackson)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.victools/jsonschema-module-jackson)](https://central.sonatype.com/artifact/com.github.victools/jsonschema-module-jackson)
 
 Module for the [jsonschema-generator](../jsonschema-generator) – deriving JSON Schema attributes from `jackson` annotations.
 
