@@ -1,5 +1,5 @@
 # Java JSON Schema Generator – Module Swagger (2.x)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-module-swagger-2/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-module-swagger-2)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.victools/jsonschema-module-swagger-2)](https://central.sonatype.com/artifact/com.github.victools/jsonschema-module-swagger-2)
 
 Module for the [jsonschema-generator](../jsonschema-generator) – deriving JSON Schema attributes from `swagger` (2.x) annotations
 
