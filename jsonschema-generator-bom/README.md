@@ -1,5 +1,5 @@
 # Java JSON Schema Generation – Bill of Materials (BOM)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-generator-bom/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-generator-bom)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.victools/jsonschema-generator-bom)](https://central.sonatype.com/artifact/com.github.victools/jsonschema-generator-bom)
 
 BOM for the [jsonschema-generator](../jsonschema-generator) – ensuring a compatible combination of the main generator and its standard modules.
 
