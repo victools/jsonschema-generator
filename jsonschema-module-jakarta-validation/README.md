@@ -1,5 +1,5 @@
 # Java JSON Schema Generator – Module jakarta.validation
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-module-jakarta-validation/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.victools/jsonschema-module-jakarta-validation)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.victools/jsonschema-module-jakarta-validation)](https://central.sonatype.com/artifact/com.github.victools/jsonschema-module-jakarta-validation)
 
 Module for the [jsonschema-generator](../jsonschema-generator) – deriving JSON Schema attributes from `jakarta.validation.constraints` annotations.
 
